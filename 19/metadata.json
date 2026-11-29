@@ -1,0 +1,11 @@
+{
+  "id": "XIX",
+  "name": "Словарь русского языка XIX века",
+  "short_name": "СлРЯ19",
+  "author": "ИЛИ РАН",
+  "year": "2023—2026",
+  "types": ["historical"],
+  "url": "https://xix.iling.spb.ru/about",
+  "description": null,
+  "search_url": "https://lexicographia.ru?q=[word]*&ivrr=0&bibliolex=0&navlex=0&neolex=0&affixoid=0&sks=0&xvi-xvii=0&pinega=0&xix=1&xviii=0&bas1=0"
+}

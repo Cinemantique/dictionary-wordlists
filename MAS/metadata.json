@@ -1,0 +1,11 @@
+{
+  "id": "MAS",
+  "name": "Словарь русского языка (МАС), 2-е издание",
+  "short_name": "MAC",
+  "author": "А. П. Евгеньева",
+  "year": "1984",
+  "types": ["explanatory"],
+  "url": "https://ru.wikipedia.org/wiki/Малый_академический_словарь",
+  "description": null,
+  "search_url": "https://lexicography.online/explanatory/mas/[first]/[word]"
+}

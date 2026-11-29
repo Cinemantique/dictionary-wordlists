@@ -1,0 +1,11 @@
+{
+  "id": "wiktionary",
+  "name": "Викисловарь",
+  "short_name": "Викисловарь",
+  "author": null,
+  "year": "2026",
+  "types": ["universal"],
+  "url": "https://ru.wiktionary.org/",
+  "description": "Свободный многоязычный словарь.",
+  "search_url": "https://ru.wiktionary.org/wiki/[word]"
+}

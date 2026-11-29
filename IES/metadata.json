@@ -1,0 +1,11 @@
+{
+  "id": "IES",
+  "name": "Историко-этимологический словарь современного русского языка",
+  "short_name": "ИЭС",
+  "author": "П. Я. Черных",
+  "year": "1993",
+  "types": ["etymological"],
+  "url": "https://www.slovorod.ru/etym-chernykh/index.html",
+  "description": null,
+  "search_url": null
+}

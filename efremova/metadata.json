@@ -1,0 +1,11 @@
+{
+  "id": "efremova",
+  "name": "Большой современный толковый словарь русского языка",
+  "short_name": "Словарь Ефремовой",
+  "author": "Т. Ф. Ефремова",
+  "year": "2006",
+  "types": ["explanatory"],
+  "url": null,
+  "description": null,
+  "search_url": "https://gufo.me/dict/efremova/[word]"
+}

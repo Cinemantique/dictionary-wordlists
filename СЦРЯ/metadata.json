@@ -1,0 +1,11 @@
+{
+  "id": "STSRYA",
+  "name": "Словарь церковнославянского и русского языка",
+  "short_name": "СЦРЯ",
+  "author": "Петербургская академия наук",
+  "year": "1847",
+  "types": ["historical"],
+  "url": "https://ru.wikipedia.org/wiki/Словарь_церковнославянского_и_русского_языка",
+  "description": null,
+  "search_url": "http://dic.feb-web.ru/rusdict/search/search.php?dictid[]=2&title=[word]&sem=&sample=&text=&pagesize=50&page=1"
+}
