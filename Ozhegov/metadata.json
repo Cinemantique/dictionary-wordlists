@@ -1,9 +1,9 @@
 {
-  "id": "Ozhegov",
+  "id": "OSH4",
   "name": "Толковый словарь русского языка (Ожегов/Шведова)",
-  "short_name": "Словарь Ожегова",
+  "short_name": "ОШ4",
   "author": "С. И. Ожегов, Н. Ю. Шведова",
-  "year": "1992",
+  "year": "1997",
   "types": ["explanatory"],
   "url": "https://ru.wikipedia.org/wiki/Словарь_Ожегова",
   "description": null,
